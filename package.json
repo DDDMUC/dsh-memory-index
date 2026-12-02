@@ -1,6 +1,6 @@
 {
   "name": "dsh-memory-index",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rule-based long-term memory for DeepSeek Harness: extract commands, files, errors, decisions, links and todos from session logs into a greppable JSON index - no model calls, no summaries, nothing invented.",
   "type": "module",
   "main": "lib/index.js",
